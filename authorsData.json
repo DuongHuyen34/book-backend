@@ -1,0 +1,553 @@
+[
+  {
+    "id": 1,
+    "name": "Nguyễn Nhật Ánh",
+    "genre": "Fiction",
+    "country": "Vietnam",
+    "booksCount": 45,
+    "followers": "125K",
+    "rating": 4.8,
+    "image": "/images/authors/fiction/NNAnh.jpg",
+    "isFeatured": true,
+    "description": "Writer Nguyen Nhat Anh was born on May 7, 1955 in Quang Nam province. He is considered one of the most successful writers of books for teenagers with more than 100 works. His stories are constantly reprinted and have never lost their appeal to those who love Nguyen Nhat Anh's writing style. In nearly 40 years of writing, he has been awarded many literary awards at home and abroad. In 2009, his work Give me a ticket to childhood was awarded the ASEAN Literature Award by the Royal Thai Government. His books have been translated into many languages ​​and published in many countries such as Korea, Japan, Thailand, and the United States. Films adapted from his works such as Kaleidoscope, I See Yellow Flowers on the Green Grass, The Girl from Yesterday, and Blue Eyes have also achieved great success.",
+    "popularBooks": [
+      "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+      "Mắt Biếc",
+      "Cho Tôi Xin Một Vé Đi Tuổi Thơ"
+    ],
+    "albums": [
+      {
+        "id": 1,
+        "title": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 12
+      },
+      {
+        "id": 2,
+        "title": "Mắt Biếc",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 10
+      },
+      {
+        "id": 3,
+        "title": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 8
+      },
+      {
+        "id": 4,
+        "title": "Cô Gái Đến Từ Hôm Qua",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 11
+      },
+      {
+        "id": 5,
+        "title": "Kính Vạn Hoa",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 15
+      },
+      {
+        "id": 6,
+        "title": "Tôi Là Bêtô",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 9
+      },
+      {
+        "id": 7,
+        "title": "Cây Chuối Non Đi Giày Xanh",
+        "author": "Nguyễn Nhật Ánh",
+        "audioCount": 13
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nguyễn Phong",
+    "genre": "Fiction",
+    "country": "Vietnam",
+    "booksCount": 12,
+    "followers": "89K",
+    "rating": 4.7,
+    "image": "/images/authors/fiction/NPhong.jpg",
+    "isFeatured": true,
+    "description": "Nguyen Phong is a Vietnamese author known for his philosophical and spiritual insights through modern storytelling. His works reflect profound views on human existence, life purpose, and inner peace, combining Buddhist philosophy with modern thought.",
+    "popularBooks": [
+      "Muôn Kiếp Nhân Sinh",
+      "Đường Xưa Mây Trắng",
+      "Trở Về Từ Xứ Tuyết"
+    ],
+    "albums": [
+      {
+        "id": 1,
+        "title": "Muôn Kiếp Nhân Sinh",
+        "author": "Nguyễn Phong",
+        "audioCount": 12
+      },
+      {
+        "id": 2,
+        "title": "Đường Xưa Mây Trắng",
+        "author": "Nguyễn Phong",
+        "audioCount": 10
+      },
+      {
+        "id": 3,
+        "title": "Trở Về Từ Xứ Tuyết",
+        "author": "Nguyễn Phong",
+        "audioCount": 8
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Nguyễn Mạnh Tuấn",
+    "genre": "Fiction",
+    "country": "Vietnam",
+    "booksCount": 8,
+    "followers": "67K",
+    "rating": 4.6,
+    "image": "/images/authors/fiction/NMTuan.jpg",
+    "isFeatured": true,
+    "description": "Modern Vietnamese novelist famous for realistic portrayals of post-war society.",
+    "popularBooks": [
+      "Cù Lao Chàm",
+      "Đứng Trước Biển",
+      "Mảnh Đất Lắm Người Nhiều Ma"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tô Hoài",
+    "genre": "Fiction",
+    "country": "Vietnam",
+    "booksCount": 20,
+    "followers": "150K",
+    "rating": 4.8,
+    "image": "/images/authors/fiction/THoai.jpg",
+    "isFeatured": true,
+    "description": "Legendary Vietnamese author, famous for 'Dế Mèn Phiêu Lưu Ký'.",
+    "popularBooks": [
+      "Dế Mèn Phiêu Lưu Ký",
+      "Miền Tây",
+      "O Chuột"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Mark Twain",
+    "genre": "Classics",
+    "country": "United States",
+    "booksCount": 28,
+    "followers": "950K",
+    "rating": 4.8,
+    "image": "/images/authors/classics/MTwain.jpg",
+    "isFeatured": true,
+    "description": "American humorist and novelist, author of The Adventures of Tom Sawyer.",
+    "popularBooks": [
+      "The Adventures of Tom Sawyer",
+      "Huckleberry Finn",
+      "The Prince and the Pauper"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Jane Austen",
+    "genre": "Classics",
+    "country": "United Kingdom",
+    "booksCount": 6,
+    "followers": "1.2M",
+    "rating": 4.9,
+    "image": "/images/authors/classics/JAusten.jpg",
+    "isFeatured": true,
+    "description": "Renowned for witty depictions of 19th-century English society.",
+    "popularBooks": [
+      "Pride and Prejudice",
+      "Emma",
+      "Sense and Sensibility"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Ernest Hemingway",
+    "genre": "Classics",
+    "country": "United States",
+    "booksCount": 10,
+    "followers": "780K",
+    "rating": 4.6,
+    "image": "/images/authors/classics/EHemingway.webp",
+    "isFeatured": true,
+    "description": "Nobel Prize-winning author known for minimalistic prose.",
+    "popularBooks": [
+      "The Old Man and the Sea",
+      "A Farewell to Arms",
+      "For Whom the Bell Tolls"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Charles Dickens",
+    "genre": "Classics",
+    "country": "United Kingdom",
+    "booksCount": 15,
+    "followers": "1.1M",
+    "rating": 4.7,
+    "image": "/images/authors/classics/CDickens.webp",
+    "description": "Iconic novelist of Victorian England, known for vivid characters.",
+    "popularBooks": [
+      "Oliver Twist",
+      "A Christmas Carol",
+      "Great Expectations"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Agatha Christie",
+    "genre": "Mystery",
+    "country": "United Kingdom",
+    "booksCount": 66,
+    "followers": "1.4M",
+    "rating": 4.7,
+    "image": "/images/authors/mystery/AChristie.jpg",
+    "isFeatured": true,
+    "description": "The Queen of Crime, best known for detective novels.",
+    "popularBooks": [
+      "Murder on the Orient Express",
+      "And Then There Were None",
+      "The ABC Murders"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Arthur Conan Doyle",
+    "genre": "Mystery",
+    "country": "United Kingdom",
+    "booksCount": 60,
+    "followers": "1.3M",
+    "rating": 4.9,
+    "image": "/images/authors/mystery/ACDoyle.png",
+    "description": "Creator of Sherlock Holmes, the world's most famous detective.",
+    "popularBooks": [
+      "A Study in Scarlet",
+      "The Hound of the Baskervilles",
+      "The Sign of Four"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Gillian Flynn",
+    "genre": "Mystery",
+    "country": "United States",
+    "booksCount": 5,
+    "followers": "540K",
+    "rating": 4.5,
+    "image": "/images/authors/mystery/GFlynn.avif",
+    "description": "Modern thriller author famous for twisted psychological stories.",
+    "popularBooks": [
+      "Gone Girl",
+      "Dark Places",
+      "Sharp Objects"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Dan Brown",
+    "genre": "Mystery",
+    "country": "United States",
+    "booksCount": 7,
+    "followers": "2.0M",
+    "rating": 4.4,
+    "image": "/images/authors/mystery/DBrown.jpg",
+    "description": "Author of global bestsellers blending mystery, art, and religion.",
+    "popularBooks": [
+      "The Da Vinci Code",
+      "Angels and Demons",
+      "Inferno"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Yuval Noah Harari",
+    "genre": "Geography",
+    "country": "Israel",
+    "booksCount": 4,
+    "followers": "1.0M",
+    "rating": 4.7,
+    "image": "/images/authors/geography/YNHarari.jpg",
+    "description": "Historian exploring humanity’s evolution and societies.",
+    "popularBooks": [
+      "Sapiens",
+      "Homo Deus",
+      "21 Lessons for the 21st Century"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Bill Bryson",
+    "genre": "Geography",
+    "country": "United States",
+    "booksCount": 18,
+    "followers": "600K",
+    "rating": 4.5,
+    "image": "/images/authors/geography/BBryson.jpg",
+    "description": "Travel writer blending humor with cultural insights.",
+    "popularBooks": [
+      "A Walk in the Woods",
+      "Down Under",
+      "Notes from a Small Island"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Michael Palin",
+    "genre": "Geography",
+    "country": "United Kingdom",
+    "booksCount": 10,
+    "followers": "300K",
+    "rating": 4.6,
+    "image": "/images/authors/geography/MPalin.webp",
+    "description": "Explorer and writer, known for documenting his world journeys.",
+    "popularBooks": [
+      "Around the World in 80 Days",
+      "Himalaya",
+      "Sahara"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Paul Theroux",
+    "genre": "Geography",
+    "country": "United States",
+    "booksCount": 25,
+    "followers": "400K",
+    "rating": 4.3,
+    "image": "/images/authors/geography/PTheroux.webp",
+    "description": "Prolific travel writer capturing the spirit of adventure.",
+    "popularBooks": [
+      "The Great Railway Bazaar",
+      "Dark Star Safari",
+      "Ghost Train to the Eastern Star"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Cố Mạn",
+    "genre": "Romance",
+    "country": "China",
+    "booksCount": 10,
+    "followers": "900K",
+    "rating": 4.6,
+    "image": "/images/authors/romance/CMan.jpg",
+    "description": "Chinese romance author famous for modern love stories.",
+    "popularBooks": [
+      "Bên Nhau Trọn Đời",
+      "Sam Sam Đến Đây Ăn Nào",
+      "Yêu Em Từ Cái Nhìn Đầu Tiên"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Diệp Lạc Vô Tâm",
+    "genre": "Romance",
+    "country": "Vietnam",
+    "booksCount": 9,
+    "followers": "600K",
+    "rating": 4.5,
+    "image": "/images/authors/romance/DLVTam.jpg",
+    "description": "Popular Vietnamese romance novelist with dramatic love plots.",
+    "popularBooks": [
+      "Mãi Mãi Là Bao Xa",
+      "Động Phòng Hoa Chúc Sát Vách",
+      "Ngủ Cùng Sói"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Nicholas Sparks",
+    "genre": "Romance",
+    "country": "United States",
+    "booksCount": 20,
+    "followers": "2.1M",
+    "rating": 4.8,
+    "image": "/images/authors/romance/NSparks.webp",
+    "description": "Bestselling author of timeless romantic novels.",
+    "popularBooks": [
+      "The Notebook",
+      "Dear John",
+      "The Last Song"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Robin Sharma",
+    "genre": "Life",
+    "country": "Canada",
+    "booksCount": 15,
+    "followers": "1.5M",
+    "rating": 4.7,
+    "image": "/images/authors/life/RSharma.jpg",
+    "description": "Motivational author inspiring leadership and mindfulness.",
+    "popularBooks": [
+      "The Monk Who Sold His Ferrari",
+      "The 5 AM Club",
+      "Who Will Cry When You Die?"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Dale Carnegie",
+    "genre": "Life",
+    "country": "United States",
+    "booksCount": 12,
+    "followers": "2.2M",
+    "rating": 4.8,
+    "image": "/images/authors/life/DCarnegie.jpg",
+    "description": "Influential author in personal development and communication.",
+    "popularBooks": [
+      "How to Win Friends and Influence People",
+      "How to Stop Worrying and Start Living"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Stephen Covey",
+    "genre": "Life",
+    "country": "United States",
+    "booksCount": 10,
+    "followers": "1.3M",
+    "rating": 4.6,
+    "image": "/images/authors/life/SCovey.jpg",
+    "description": "Leadership and habits expert, author of 7 Habits of Highly Effective People.",
+    "popularBooks": [
+      "The 7 Habits",
+      "First Things First",
+      "The 8th Habit"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Paulo Coelho",
+    "genre": "Life",
+    "country": "Brazil",
+    "booksCount": 30,
+    "followers": "2.5M",
+    "rating": 4.8,
+    "image": "/images/authors/life/PCoelho.jpg",
+    "description": "Philosophical novelist, exploring spirituality and destiny.",
+    "popularBooks": [
+      "The Alchemist",
+      "Brida",
+      "Veronika Decides to Die"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "J.K. Rowling",
+    "genre": "Kids",
+    "country": "United Kingdom",
+    "booksCount": 12,
+    "followers": "5.0M",
+    "rating": 4.9,
+    "image": "/images/authors/kids/JKRowling.jpg",
+    "isFeatured": true,
+    "description": "Creator of the Harry Potter series, inspiring children worldwide.",
+    "popularBooks": [
+      "Harry Potter Series",
+      "Fantastic Beasts",
+      "The Ickabog"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Dr. Seuss",
+    "genre": "Kids",
+    "country": "United States",
+    "booksCount": 40,
+    "followers": "1.2M",
+    "rating": 4.7,
+    "image": "/images/authors/kids/DSeuss.jpg",
+    "description": "Beloved children's author famous for rhymes and imagination.",
+    "popularBooks": [
+      "The Cat in the Hat",
+      "Green Eggs and Ham",
+      "Oh, the Places You'll Go!"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Roald Dahl",
+    "genre": "Kids",
+    "country": "United Kingdom",
+    "booksCount": 20,
+    "followers": "900K",
+    "rating": 4.8,
+    "image": "/images/authors/kids/RDahl.jpg",
+    "isFeatured": true,
+    "description": "Master storyteller creating magical adventures for kids.",
+    "popularBooks": [
+      "Matilda",
+      "Charlie and the Chocolate Factory",
+      "The BFG"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Malala Yousafzai",
+    "genre": "Education",
+    "country": "Pakistan",
+    "booksCount": 3,
+    "followers": "800K",
+    "rating": 4.8,
+    "image": "/images/authors/education/Malala.jpg",
+    "description": "Nobel laureate advocating for girls’ education and human rights.",
+    "popularBooks": [
+      "I Am Malala",
+      "We Are Displaced"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Ken Robinson",
+    "genre": "Education",
+    "country": "United Kingdom",
+    "booksCount": 8,
+    "followers": "500K",
+    "rating": 4.7,
+    "image": "/images/authors/education/KRobinson.jpg",
+    "description": "Inspirational speaker on creativity and learning innovation.",
+    "popularBooks": [
+      "The Element",
+      "Creative Schools",
+      "Finding Your Element"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Maria Montessori",
+    "genre": "Education",
+    "country": "Italy",
+    "booksCount": 15,
+    "followers": "450K",
+    "rating": 4.9,
+    "image": "/images/authors/education/MMontessori.jpg",
+    "description": "Founder of the Montessori education method emphasizing independence.",
+    "popularBooks": [
+      "The Montessori Method",
+      "The Absorbent Mind"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Howard Gardner",
+    "genre": "Education",
+    "country": "United States",
+    "booksCount": 10,
+    "followers": "320K",
+    "rating": 4.5,
+    "image": "/images/authors/education/HGardner.webp",
+    "description": "Psychologist known for theory of multiple intelligences.",
+    "popularBooks": [
+      "Frames of Mind",
+      "Multiple Intelligences",
+      "The Unschooled Mind"
+    ]
+  }
+]
