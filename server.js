@@ -52,9 +52,16 @@ const PORT = process.env.PORT || 5000;
 
 // 👉 Cho phép truy cập thư mục ảnh tĩnh (ví dụ: backend/images)
 const path = require("path");
+// Áp CORS cho các route static trước khi phục vụ tệp
+app.use(["/images", "/audio"], cors({
+  origin: process.env.CLIENT_URL || "http://localhost:5173",
+  credentials: true
+}));
 app.use("/images", express.static(path.join(__dirname, "images")));
+// 👉 Cho phép truy cập thư mục audio tĩnh (ví dụ: backend/audio)
+app.use("/audio", express.static(path.join(__dirname, "audio")));
 
-connectDB(process.env.MONGO_URI);
+connectDB(process.env.MONGODB_URI || process.env.MONGO_URI || "mongodb://localhost:27017/readio");
 
 const authorRoutes = require("./routes/authorRoutes"); // 📘 thêm route tác giả
 

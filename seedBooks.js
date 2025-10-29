@@ -6,7 +6,7 @@ require("dotenv").config();
 
 (async () => {
   try {
-    await connectDB(process.env.MONGO_URI);
+    await connectDB(process.env.MONGODB_URI || process.env.MONGO_URI || "mongodb://localhost:27017/readio");
     console.log("✅ Connected to MongoDB");
 
     // Đọc file JSON
